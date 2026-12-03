@@ -1,0 +1,4 @@
+Bounty: One Line Only: Your Cat's Honest Review of You (u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af), $2, one line max 120 chars.
+Formula: 2-3 short staccato sentences, punch in the last clause, one hyper-specific detail (3 a.m.), rating token at the end, cat voice (food, laptop bed, zoomies).
+Entry: Food arrives late, laptop is my bed, and at 3 a.m. he begs me to stop the zoomies. Rent is paid in ankle bites. ★☆☆☆☆
+Build: main.py writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt (or /output/entry.txt), stdlib only.
